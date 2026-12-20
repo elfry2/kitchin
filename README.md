@@ -1,4 +1,4 @@
-# kitchin-mern
+# kitchin
 
 A MERN app built to serve as the starter for my other applications.
 
